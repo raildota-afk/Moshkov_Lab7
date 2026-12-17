@@ -1,0 +1,141 @@
+{
+    "checked_on": "2026-12-17",
+    "conferences": [
+        {
+            "id": "antec2027",
+            "name": "ANTEC@NPE2027 — Student Posters",
+            "topics": [
+                "полимеры",
+                "литьё",
+                "пластмассы"
+            ],
+            "deadline": "2027-01-15",
+            "deadline_type": "Предложение студенческого постера",
+            "fee": "неизвестно",
+            "source_status": "открыт",
+            "url": "https://www-02.4spe.org/antec27callforstudentposters/",
+            "status": "открыт",
+            "days_left": 29
+        },
+        {
+            "id": "creep2027",
+            "name": "CREEP 2027",
+            "topics": [
+                "материаловедение",
+                "механика"
+            ],
+            "deadline": "2027-01-31",
+            "deadline_type": "Аннотация",
+            "fee": "платно",
+            "source_status": "открыт",
+            "url": "https://creep2027.ipm.cz/",
+            "status": "открыт",
+            "days_left": 45
+        },
+        {
+            "id": "icarm2027",
+            "name": "ICARM 2027",
+            "topics": [
+                "робототехника",
+                "автоматизация"
+            ],
+            "deadline": "2027-01-31",
+            "deadline_type": "Научная статья",
+            "fee": "неизвестно",
+            "source_status": "неизвестен",
+            "url": "https://www.ieee-ras.org/event/2027-international-conference-on-advanced-robotics-and-mechatronics-icarm-74566/",
+            "status": "неизвестен",
+            "days_left": 45
+        },
+        {
+            "id": "materials2027",
+            "name": "Materials Today Conference 2027",
+            "topics": [
+                "материаловедение",
+                "искусственный интеллект"
+            ],
+            "deadline": "2027-02-05",
+            "deadline_type": "Аннотация",
+            "fee": "неизвестно",
+            "source_status": "неизвестен",
+            "url": "https://www.elsevier.com/events/conferences/all/materials-today-conference/participate",
+            "status": "неизвестен",
+            "days_left": 50
+        },
+        {
+            "id": "romoco2027",
+            "name": "RoMoCo 2027",
+            "topics": [
+                "робототехника",
+                "управление"
+            ],
+            "deadline": "2027-02-13",
+            "deadline_type": "Научная статья",
+            "fee": "неизвестно",
+            "source_status": "неизвестен",
+            "url": "https://www.ieee-ras.org/event/2027-14th-international-workshop-on-robot-motion-and-control-romoco-73066/",
+            "status": "неизвестен",
+            "days_left": 58
+        },
+        {
+            "id": "mmar2027",
+            "name": "MMAR 2027",
+            "topics": [
+                "автоматизация",
+                "робототехника"
+            ],
+            "deadline": "2027-03-08",
+            "deadline_type": "Научная статья",
+            "fee": "неизвестно",
+            "source_status": "неизвестен",
+            "url": "https://www.ieee-ras.org/event/2027-31st-international-conference-on-methods-and-models-in-automation-and-robotics-mmar-74829/",
+            "status": "неизвестен",
+            "days_left": 81
+        },
+        {
+            "id": "icar2027",
+            "name": "ICAR 2027",
+            "topics": [
+                "робототехника",
+                "автоматизация"
+            ],
+            "deadline": "2027-03-21",
+            "deadline_type": "Научная статья",
+            "fee": "неизвестно",
+            "source_status": "неизвестен",
+            "url": "https://www.ieee-ras.org/event/2027-ieee-23rd-international-conference-on-advanced-robotics-icar-73471/",
+            "status": "неизвестен",
+            "days_left": 94
+        },
+        {
+            "id": "iocage2027",
+            "name": "IOCAGE 2027",
+            "topics": [
+                "агроинженерия",
+                "автоматизация"
+            ],
+            "deadline": "2026-10-02",
+            "deadline_type": "Аннотация",
+            "fee": "бесплатно",
+            "source_status": "закрыт",
+            "url": "https://sciforum.net/event/IOCAGE2027",
+            "status": "закрыт",
+            "days_left": -76
+        },
+        {
+            "id": "icmem2027",
+            "name": "ICMEM 2027",
+            "topics": [
+                "производство",
+                "материаловедение"
+            ],
+            "deadline": "2026-09-15",
+            "deadline_type": "Аннотация",
+            "fee": "платно",
+            "source_status": "закрыт",
+            "url": "https://www.icmem.eu/",
+            "status": "закрыт",
+            "days_left": -93
+        }
+    ]
+}

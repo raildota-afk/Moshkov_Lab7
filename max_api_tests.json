@@ -1,0 +1,8 @@
+{
+    "mode": "API simulation",
+    "received": 6,
+    "responses": 6,
+    "marker": 12345,
+    "tests_passed": true,
+    "real_max_connection": false
+}

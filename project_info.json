@@ -1,0 +1,15 @@
+{
+    "project_name": "Moshkov Conference Radar",
+    "author": "Мошков Р. Д.",
+    "group": "4384",
+    "language": "Python",
+    "messenger": "MAX",
+    "description": "Подбор научных конференций",
+    "filters": [
+        "Направление конференции",
+        "Срок подачи заявки",
+        "Статус приёма заявок",
+        "Стоимость участия"
+    ],
+    "timezone": "Europe/Moscow"
+}
